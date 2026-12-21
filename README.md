@@ -2,7 +2,7 @@
 
 Questo è il mio portfolio per il PCTO: uno spazio in cui raccolgo i progetti fatti a scuola e quelli realizzati per conto mio.
 
-Mi interessano soprattutto l’hardware, le riparazioni e il fai da te. Il sito è realizzato con **HTML, CSS e JavaScript**, si adatta a PC e telefono e permette di scegliere tra tema chiaro e scuro.
+Il sito è realizzato con **HTML, CSS e JavaScript**, si adatta a PC e telefono e permette di scegliere tra tema chiaro e scuro.
 
 ## Cosa trovi nel sito
 
