@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV di Michele Pesaresi · Il mio portfolio</title>
+    <meta
+      name="description"
+      content="Il mio curriculum: hardware, riparazioni, esperienza da Computer Discount e formazione in informatica."
+    />
+    <meta name="theme-color" content="#5120a2" />
+    <link rel="icon" type="image/png" href="../data/assets/logo-personale.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Salta al contenuto</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html" aria-label="Il mio portfolio — Home"
+          ><img
+            class="brand-logo"
+            src="../data/assets/logo-personale.png"
+            alt=""
+            width="44"
+            height="44"
+          /><span>IL MIO PORTFOLIO<small>HARDWARE E FAI DA TE</small></span></a
+        >
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Attiva il tema scuro"
+            aria-pressed="false"
+            title="Attiva il tema scuro"
+            hidden
+          >
+            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M20.5 14.5A8.8 8.8 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              /></svg
+            ><svg class="theme-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+            </svg></button
+          ><button
+            class="menu-toggle"
+            type="button"
+            aria-controls="navigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menu
+          </button>
+        </div>
+        <nav class="navigation" id="navigation" aria-label="Navigazione principale">
+          <a href="../index.html">Home</a><a href="progetti.html">Progetti</a
+          ><a href="certificazioni.html">Certificazioni</a
+          ><a href="cv.html" aria-current="page">CV</a><a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-hero cv-hero">
+        <div class="wrap">
+          <p class="eyebrow">Curriculum vitae</p>
+          <h1>Michele Pesaresi</h1>
+          <p class="cv-role">Tecnico hardware informatico</p>
+        </div>
+      </section>
+      <div class="section wrap cv-layout">
+        <aside class="cv-sidebar" aria-label="Contatti del curriculum">
+          <section aria-labelledby="cv-contact">
+            <h2 id="cv-contact">Contatti</h2>
+            <ul class="cv-contact-list" role="list">
+              <li>
+                <span>Email</span
+                ><a href="mailto:michelepesaresi1708@gmail.com">michelepesaresi1708@gmail.com</a>
+              </li>
+              <li><span>Telefono</span><a href="tel:+393714498648">+39 371 4498648</a></li>
+              <li><span>Località</span>Polverigi (AN)</li>
+            </ul>
+          </section>
+        </aside>
+        <div class="cv-main">
+          <section class="cv-section" aria-labelledby="cv-experience">
+            <p class="eyebrow">Esperienza</p>
+            <h2 id="cv-experience">Computer Discount</h2>
+            <p class="cv-subtitle">Jesi · Viale del Lavoro 24</p>
+            <h3>Di cosa mi sono occupato</h3>
+            <ul>
+              <li>Riparazione e assemblaggio di PC.</li>
+              <li>Utilizzo di software per il recupero dei dati.</li>
+              <li>Assistenza informatica.</li>
+            </ul>
+            <div class="cv-company">
+              <h3>Cosa fa l’azienda</h3>
+              <p>
+                Computer Discount è un negozio di informatica e telefonia. Vende e offre assistenza
+                su PC, notebook, tablet, smartphone e periferiche. Si occupa di riparazioni e
+                supporto tecnico anche per altre aziende, sia da remoto sia con interventi
+                direttamente presso la loro sede.
+              </p>
+            </div>
+          </section>
+          <section class="cv-section" aria-labelledby="cv-skills">
+            <p class="eyebrow">Competenze</p>
+            <h2 id="cv-skills">Cosa so fare</h2>
+            <ul class="cv-skills">
+              <li>Riparazione di PC e smartphone</li>
+              <li>Linux, Docker e Proxmox</li>
+              <li>Conoscenza di Windows</li>
+              <li>Lavoro in squadra</li>
+              <li>Organizzazione del lavoro</li>
+            </ul>
+          </section>
+          <section class="cv-section" aria-labelledby="cv-education">
+            <p class="eyebrow">Formazione</p>
+            <h2 id="cv-education">I.I.S. Marconi Pieralisi</h2>
+            <p>Informatica</p>
+            <p class="cv-year">Diploma previsto nel 2027</p>
+          </section>
+        </div>
+      </div>
+      <section class="wrap cv-download" aria-label="Scarica il curriculum">
+        <a
+          class="button"
+          href="../data/assets/documenti/CV_Michele_Pesaresi.pdf"
+          download="CV_Michele_Pesaresi.pdf"
+          type="application/pdf"
+          >Scarica il CV (PDF)</a
+        >
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><p>© 2026 · Michele Pesaresi</p></div>
+    </footer>
+  </body>
+</html>

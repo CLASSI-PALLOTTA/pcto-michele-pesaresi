@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Progetti · Il mio portfolio</title>
+    <meta name="description" content="Progetti scolastici e non scolastici, con il tag Illegali." />
+    <meta name="theme-color" content="#5120a2" />
+    <link rel="icon" type="image/png" href="../data/assets/logo-personale.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Salta al contenuto</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html" aria-label="Il mio portfolio — Home"
+          ><img
+            class="brand-logo"
+            src="../data/assets/logo-personale.png"
+            alt=""
+            width="44"
+            height="44"
+          /><span>IL MIO PORTFOLIO<small>HARDWARE E FAI DA TE</small></span></a
+        >
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Attiva il tema scuro"
+            aria-pressed="false"
+            title="Attiva il tema scuro"
+            hidden
+          >
+            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M20.5 14.5A8.8 8.8 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              /></svg
+            ><svg class="theme-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+            </svg></button
+          ><button
+            class="menu-toggle"
+            type="button"
+            aria-controls="navigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menu
+          </button>
+        </div>
+        <nav class="navigation" id="navigation" aria-label="Navigazione principale">
+          <a href="../index.html">Home</a><a href="progetti.html" aria-current="page">Progetti</a
+          ><a href="certificazioni.html">Certificazioni</a><a href="cv.html">CV</a
+          ><a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-hero">
+        <div class="wrap">
+          <p class="eyebrow">I miei lavori</p>
+          <h1>Progetti.</h1>
+          <p>Quelli fatti a scuola e quelli fatti per conto mio.</p>
+        </div>
+      </section>
+      <section class="section wrap">
+        <div class="project-toolbar" hidden>
+          <div class="filters" role="group" aria-label="Filtra i progetti">
+            <button type="button" data-filter="tutti" aria-pressed="true">Tutti</button
+            ><button type="button" data-filter="scolastici" aria-pressed="false">Scolastici</button
+            ><button
+              type="button"
+              data-filter="non-scolastici"
+              aria-pressed="false"
+              aria-controls="personal-tags"
+              aria-expanded="false"
+            >
+              Non scolastici
+            </button>
+          </div>
+          <div
+            class="tag-controls"
+            id="personal-tags"
+            role="group"
+            aria-label="Tag non scolastici"
+            hidden
+          >
+            <button
+              class="tag-toggle"
+              type="button"
+              data-tag-filter="illegali"
+              aria-pressed="false"
+            >
+              Illegali
+            </button>
+          </div>
+        </div>
+        <p
+          class="filter-status"
+          id="filter-status"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          5 progetti caricati
+        </p>
+        <section
+          class="project-section"
+          id="scolastici"
+          data-project-section="scolastici"
+          aria-labelledby="school-title"
+        >
+          <h2 id="school-title">Scolastici</h2>
+          <div class="project-grid" data-project-list="scolastici">
+            <article
+              class="project-card"
+              data-project
+              data-project-id="tetris"
+              data-category="scolastici"
+              data-tags=""
+            >
+              <a class="project-card-cover slide-lilac" href="tetris.html" aria-label="Apri Tetris"
+                ><img
+                  src="../data/assets/progetti/tetris/tetris-menu.png"
+                  alt="Schermata iniziale del mio Tetris con il pulsante Start Game"
+                  width="1917"
+                  height="1070"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <p class="project-meta">Terzo anno · C#</p>
+              <h3><a href="tetris.html">Tetris</a></h3>
+              <p>Il gioco dell’anno del terzo anno, realizzato in C#.</p>
+            </article>
+            <article
+              class="project-card"
+              data-project
+              data-project-id="magazzino"
+              data-category="scolastici"
+              data-tags=""
+            >
+              <a
+                class="project-card-cover slide-lime"
+                href="gestionale-magazzino.html"
+                aria-label="Apri Gestionale di un magazzino"
+                ><img
+                  src="../data/assets/progetti/magazzino/magazzino-interfaccia.png"
+                  alt="Interfaccia del gestionale con ingredienti, piatti, menu e importazione ed esportazione dei file"
+                  width="1544"
+                  height="894"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <p class="project-meta">Quarto anno · C#</p>
+              <h3><a href="gestionale-magazzino.html">Gestionale di un magazzino</a></h3>
+              <p>
+                Il progetto del quarto anno: un gestionale in C# per il magazzino di un ristorante.
+              </p>
+            </article>
+          </div>
+          <p
+            class="project-empty"
+            data-empty="scolastici"
+            data-default="Nessun progetto scolastico da mostrare."
+            hidden
+          >
+            Nessun progetto scolastico da mostrare.
+          </p>
+        </section>
+        <section
+          class="project-section"
+          id="non-scolastici"
+          data-project-section="non-scolastici"
+          aria-labelledby="personal-title"
+        >
+          <h2 id="personal-title">Non scolastici</h2>
+          <div class="project-grid" data-project-list="non-scolastici">
+            <article
+              class="project-card"
+              data-project
+              data-project-id="orologio"
+              data-category="non-scolastici"
+              data-tags=""
+            >
+              <a
+                class="project-card-cover slide-peach"
+                href="orologio.html"
+                aria-label="Apri Orologio fai da te"
+                ><img
+                  src="../data/assets/progetti/orologio/orologio-fronte.jpg"
+                  alt="Orologio fai da te visto dal davanti"
+                  width="1201"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <p class="project-meta">Fai da te</p>
+              <h3><a href="orologio.html">Orologio fai da te</a></h3>
+              <p>Orologio stampanto in 3d con matrice led.</p>
+            </article>
+            <article
+              class="project-card"
+              data-project
+              data-project-id="nfc"
+              data-category="non-scolastici"
+              data-tags="illegali"
+            >
+              <a
+                class="project-card-cover slide-lilac"
+                href="lettore-scrittore-nfc.html"
+                aria-label="Apri Lettore/Scrittore NFC portatile"
+                ><img
+                  src="../data/assets/progetti/nfc/nfc-fronte.jpg"
+                  alt="Vista frontale del lettore e scrittore NFC portatile"
+                  width="1600"
+                  height="1201"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <p class="project-meta">Progetto personale</p>
+              <h3><a href="lettore-scrittore-nfc.html">Lettore/Scrittore NFC portatile</a></h3>
+              <p>Lettore e scrittore tag nfc compatto e portatile</p>
+              <div class="tags"><span>Illegali</span></div>
+            </article>
+            <article
+              class="project-card"
+              data-project
+              data-project-id="taser"
+              data-category="non-scolastici"
+              data-tags="illegali"
+            >
+              <a class="project-card-cover slide-lime" href="taser.html" aria-label="Apri Taser"
+                ><img
+                  src="../data/assets/progetti/taser/taser-esterno.jpg"
+                  alt="Vista esterna del progetto Taser"
+                  width="1201"
+                  height="1600"
+                  loading="lazy"
+                  decoding="async"
+              /></a>
+              <p class="project-meta">Progetto personale</p>
+              <h3><a href="taser.html">Taser</a></h3>
+              <p>Taser.</p>
+              <div class="tags"><span>Illegali</span></div>
+            </article>
+          </div>
+          <p
+            class="project-empty"
+            data-empty="non-scolastici"
+            data-default="Nessun progetto personale da mostrare."
+            hidden
+          >
+            Nessun progetto personale da mostrare.
+          </p>
+        </section>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><p>© 2026 · Michele Pesaresi</p></div>
+    </footer>
+  </body>
+</html>

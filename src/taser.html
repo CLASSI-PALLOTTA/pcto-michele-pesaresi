@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taser · Il mio portfolio</title>
+    <meta name="description" content="Le foto del progetto." />
+    <meta name="theme-color" content="#5120a2" />
+    <link rel="icon" type="image/png" href="../data/assets/logo-personale.png" />
+    <script src="theme.js"></script>
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Salta al contenuto</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="../index.html" aria-label="Il mio portfolio — Home"
+          ><img
+            class="brand-logo"
+            src="../data/assets/logo-personale.png"
+            alt=""
+            width="44"
+            height="44"
+          /><span>IL MIO PORTFOLIO<small>HARDWARE E FAI DA TE</small></span></a
+        >
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            type="button"
+            data-theme-toggle
+            aria-label="Attiva il tema scuro"
+            aria-pressed="false"
+            title="Attiva il tema scuro"
+            hidden
+          >
+            <svg class="theme-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M20.5 14.5A8.8 8.8 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linejoin="round"
+              /></svg
+            ><svg class="theme-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7" />
+              <path
+                d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="square"
+              />
+            </svg></button
+          ><button
+            class="menu-toggle"
+            type="button"
+            aria-controls="navigation"
+            aria-expanded="false"
+            hidden
+          >
+            Menu
+          </button>
+        </div>
+        <nav class="navigation" id="navigation" aria-label="Navigazione principale">
+          <a href="../index.html">Home</a
+          ><a href="progetti.html" aria-current="location">Progetti</a
+          ><a href="certificazioni.html">Certificazioni</a><a href="cv.html">CV</a
+          ><a href="contatti.html">Contatti</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="page-hero project-hero">
+        <div class="wrap">
+          <p class="eyebrow">Progetto personale</p>
+          <h1>Taser.</h1>
+          <p class="detail-tag">Illegali</p>
+        </div>
+      </section>
+      <section class="section wrap project-detail">
+        <div class="project-detail-copy">
+          <h2>Il progetto</h2>
+          <p>Bhe se vuoi dare una piccola scossa a chi ti dà fastidio ora lo puoi fare :)</p>
+        </div>
+
+        <div class="project-gallery" aria-label="Immagini di Taser">
+          <figure class="gallery-lead">
+            <a
+              href="../data/assets/progetti/taser/taser-esterno.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Apri immagine 1 di Taser"
+              ><img
+                src="../data/assets/progetti/taser/taser-esterno.jpg"
+                alt="Vista esterna del progetto Taser"
+                width="1201"
+                height="1600"
+                loading="lazy"
+                decoding="async"
+            /></a>
+            <figcaption>Vista esterna.</figcaption>
+          </figure>
+          <figure>
+            <a
+              href="../data/assets/progetti/taser/taser-interno.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Apri immagine 2 di Taser"
+              ><img
+                src="../data/assets/progetti/taser/taser-interno.jpg"
+                alt="Vista interna del progetto Taser"
+                width="1600"
+                height="1599"
+                loading="lazy"
+                decoding="async"
+            /></a>
+            <figcaption>Vista interna.</figcaption>
+          </figure>
+        </div>
+        <a class="text-link" href="progetti.html#non-scolastici">Torna ai progetti</a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner"><p>© 2026 · Michele Pesaresi</p></div>
+    </footer>
+  </body>
+</html>

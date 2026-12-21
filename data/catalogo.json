@@ -1,0 +1,57 @@
+[
+  {
+    "id": "tetris",
+    "titolo": "Tetris",
+    "pagina": "src/tetris.html",
+    "categoria": "scolastici",
+    "tag": [],
+    "immagini": [
+      "data/assets/progetti/tetris/tetris-menu.png",
+      "data/assets/progetti/tetris/tetris-partita.png"
+    ]
+  },
+  {
+    "id": "magazzino",
+    "titolo": "Gestionale di un magazzino",
+    "pagina": "src/gestionale-magazzino.html",
+    "categoria": "scolastici",
+    "tag": [],
+    "immagini": ["data/assets/progetti/magazzino/magazzino-interfaccia.png"]
+  },
+  {
+    "id": "orologio",
+    "titolo": "Orologio fai da te",
+    "pagina": "src/orologio.html",
+    "categoria": "non-scolastici",
+    "tag": [],
+    "immagini": [
+      "data/assets/progetti/orologio/orologio-fronte.jpg",
+      "data/assets/progetti/orologio/orologio-retro.jpg",
+      "data/assets/progetti/orologio/orologio-interno.jpg"
+    ],
+    "video": "data/assets/progetti/orologio/orologio-video-senza-audio.mp4"
+  },
+  {
+    "id": "nfc",
+    "titolo": "Lettore/Scrittore NFC portatile",
+    "pagina": "src/lettore-scrittore-nfc.html",
+    "categoria": "non-scolastici",
+    "tag": ["illegali"],
+    "immagini": [
+      "data/assets/progetti/nfc/nfc-fronte.jpg",
+      "data/assets/progetti/nfc/nfc-retro.jpg",
+      "data/assets/progetti/nfc/nfc-acceso.jpg"
+    ]
+  },
+  {
+    "id": "taser",
+    "titolo": "Taser",
+    "pagina": "src/taser.html",
+    "categoria": "non-scolastici",
+    "tag": ["illegali"],
+    "immagini": [
+      "data/assets/progetti/taser/taser-esterno.jpg",
+      "data/assets/progetti/taser/taser-interno.jpg"
+    ]
+  }
+]
